@@ -1,0 +1,90 @@
+[
+  {
+    "rule_id": "directtest2_ROOT.1_0_0",
+    "domain_id": "compliance_sebi",
+    "version_id": "6f0a427b-84b8-4903-b72f-221a44546a43",
+    "source_document": "directtest2",
+    "clause_ref": "ROOT.1_0",
+    "quoted_text": "In accordance with the Securities and Exchange Board of India (Investment\nAdvisers) Regulations, 2013 (‘the IA Regulations’), IAs shall ensure\ncompliance with the following guidelines:\n(i) Client Level Segregation of Advisory and Distribution Activities\nTo ensure client level segregation at IA’s group/family? level, as per\nRegulation 22(5) of the IA Regulations, following compliance and\nmonitoring process shall be adopted:\n(a) Existing clients, who wish to take advisory services, will not be\neligible for availing distribution services within the group/family of\nIA. Similarly, existing clients who wish to take distribution services\nwill not be eligible for availing advisory services within the\ngroup/family of IA.\n(b) A new client will be eligible to avail either advisory or distribution\nservices within the group/family of IA. However, the option to avail\neither advisory services or distribution services shall be made\navailable to such client at the time of on boarding.\n(c) Client under these guidelines shall include individual client or non-\nindividual client.\n(d) The client shall have discretion to continue holding assets prior to\nthe applicability of this segregation under the existing\nadvisory/distribution arrangement. However, the client shall not be\nforced to liquidate/switch such existing holdings.",
+    "policy_interpretation": null,
+    "effective_date": "2026-07-12",
+    "stage_id": "INTERPRETATION_REQUIRED",
+    "duplicate_rule_ids": [
+      "directtest2_ROOT.1_0_0",
+      "directtest2_ROOT.1_0_1",
+      "directtest2_ROOT.1_0_2",
+      "directtest2_ROOT.1_0_3",
+      "directtest2_ROOT.1_0_4",
+      "directtest2_ROOT.1_0_5",
+      "directtest2_ROOT.1_0_6"
+    ]
+  },
+  {
+    "rule_id": "directtest2_ROOT.2_2_0",
+    "domain_id": "compliance_sebi",
+    "version_id": "72db41cf-d696-4bee-b024-7cf49d26cc46",
+    "source_document": "directtest2",
+    "clause_ref": "ROOT.2_2",
+    "quoted_text": "Regulation 2. (1) (gc) respectively of the IA Regulations\nPage 6 of 94\nS=5) anda vfeyfs six fafa até\n———, Securities and Exchange Board of India\n(e) Permanent Account Number (PAN) of each client shall be the\ncontrol record for identification and client level segregation.\n(f) In case of an individual client, “family of client’? shall be reckoned\nas a single client and PAN of all members in “family of client” would\njointly and severally be the control record. However, the same is not\napplicable for non-individual clients.\n(g) The dependent family members shall be those members whose\nassets on which investment advisory is sought/provided, originate\nfrom income of a single entity i.e. earning individual client in the\nfamily. The client shall provide an annual declaration or periodic\nupdation as the case maybe in respect of such dependent family\nmembers.\n(h) IA shall, wherever available, advise direct plans (non-commission\nbased) of products only.\n(i) The IAs shall maintain on record an annual certificate from an\nauditor confirming compliance with the client level segregation\nrequirements as specified in Regulation 22 of the IA\nRegulations. Such annual certificate shall be obtained within 6\nmonths of the end of the financial year and form part of compliance\naudit, in terms of Regulation 19(3) of the IA Regulations.”4\n(j) The IAs providing investment advisory services exclusively to\ninstitutional clients and accredited investors may not be subject to\ncompliance with the requirements of segregation of investment\nadvisory and distribution activities provided that the client/investor\nsigns a standard waiver stating the above.",
+    "policy_interpretation": null,
+    "effective_date": "2026-07-12",
+    "stage_id": "INTERPRETATION_REQUIRED",
+    "duplicate_rule_ids": [
+      "directtest2_ROOT.2_2_0",
+      "directtest2_ROOT.2_2_1",
+      "directtest2_ROOT.2_2_2",
+      "directtest2_ROOT.2_2_3",
+      "directtest2_ROOT.2_2_4",
+      "directtest2_ROOT.2_2_5",
+      "directtest2_ROOT.2_2_6",
+      "directtest2_ROOT.2_2_7"
+    ]
+  },
+  {
+    "rule_id": "directtest2_ROOT.2.5_5.1_4_0",
+    "domain_id": "compliance_sebi",
+    "version_id": "7b7e6300-ddae-485e-b556-17147120d1a8",
+    "source_document": "directtest2",
+    "clause_ref": "ROOT.2.5_5.1_4",
+    "quoted_text": "(b) The deposit shall be maintained with a scheduled bank marked as\nlien in favor of Investment Adviser Administration and Supervisory\nbody (IAASB), in the manner and form as may be specified by IAASB.\n(c) The deposit amount may be revised for any change in applicable\namount of deposit, based on the maximum number of clients on any",
+    "policy_interpretation": null,
+    "effective_date": "2026-07-12",
+    "stage_id": "INTERPRETATION_REQUIRED",
+    "duplicate_rule_ids": [
+      "directtest2_ROOT.2.5_5.1_4_0",
+      "directtest2_ROOT.2.5_5.1_4_1",
+      "directtest2_ROOT.2.5_5.1_4_2",
+      "directtest2_ROOT.2.5_5.1_4_3"
+    ]
+  },
+  {
+    "rule_id": "directtest2_ROOT.2.5_5.2025_1_0",
+    "domain_id": "compliance_sebi",
+    "version_id": "2c092de1-cece-4751-839a-f689e0dc51f5",
+    "source_document": "directtest2",
+    "clause_ref": "ROOT.2.5_5.2025_1",
+    "quoted_text": "(iv) Deposit requirement®\n(a) As per Regulation 8 of the IA Regulations, an investment adviser shall\nmaintain a deposit of such sum, as specified by SEBI from time to\ntime. The deposit requirements shall be based on the maximum\nnumber of clients of IA on any day of the previous financial year, as\nunder:\nNo. of clients Deposit\nUp to 150 clients = 1 lakh",
+    "policy_interpretation": null,
+    "effective_date": "2026-07-12",
+    "stage_id": "INTERPRETATION_REQUIRED",
+    "duplicate_rule_ids": [
+      "directtest2_ROOT.2.5_5.2025_1_0",
+      "directtest2_ROOT.2.5_5.2025_1_1"
+    ]
+  },
+  {
+    "rule_id": "directtest2_ROOT.2.5_5.7_0_0",
+    "domain_id": "compliance_sebi",
+    "version_id": "2a4bea6f-d5a1-4952-8692-9e4899b686da",
+    "source_document": "directtest2",
+    "clause_ref": "ROOT.2.5_5.7_0",
+    "quoted_text": "Page 10 of 94\nS=5) anda vfeyfs six fafa até\n———, Securities and Exchange Board of India\nindividual clients and accredited investors, fee related terms and\nconditions shall be governed through bilaterally negotiated\ncontractual terms.\nNote:\nThe fee limit and mode of fees payable for the existing\nIndividual/HUF clients as on January 8, 2025, shall remain\nunchanged till the expiry of the current agreement, or up to June 30,",
+    "policy_interpretation": null,
+    "effective_date": "2026-07-12",
+    "stage_id": "INTERPRETATION_REQUIRED",
+    "duplicate_rule_ids": [
+      "directtest2_ROOT.2.5_5.7_0_0",
+      "directtest2_ROOT.2.5_5.7_0_1"
+    ]
+  }
+]
